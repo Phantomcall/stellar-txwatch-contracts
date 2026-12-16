@@ -16,7 +16,7 @@ jobs:
       # Issue #318 — rely on rust-toolchain.toml for the pinned toolchain,
       # targets, and components so CI matches local builds.
       - name: Install Rust toolchain
-        uses: dtolnay/rust-toolchain@b3b07ba8b418998c39fb20f53e8b695cdcc8de1b  # master
+        uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31  # master
         with:
           toolchain: stable
           targets: wasm32-unknown-unknown
